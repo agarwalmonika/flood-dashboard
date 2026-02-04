@@ -1,0 +1,21 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": { "ward": "Ward A", "factor": 1.0 },
+"geometry": {
+"type": "Polygon",
+"coordinates": [[[75.78,26.92],[75.80,26.92],[75.80,26.90],[75.78,26.90],[75.78,26.92]]]
+}
+},
+{
+"type": "Feature",
+"properties": { "ward": "Ward B", "factor": 1.4 },
+"geometry": {
+"type": "Polygon",
+"coordinates": [[[75.81,26.93],[75.83,26.93],[75.83,26.91],[75.81,26.91],[75.81,26.93]]]
+}
+}
+]
+}
